@@ -1,0 +1,7 @@
+{
+  "api_key": "nvapi-YOUR_KEY_HERE",
+  "base_url": "https://integrate.api.nvidia.com/v1",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "max_tokens": 16384,
+  "temperature": 0.5
+}
